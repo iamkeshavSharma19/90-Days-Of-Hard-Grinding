@@ -4,7 +4,7 @@
  */
 var isPalindrome = function (x) {
   // handling the negative numbers
-  if (x < 0) return false;
+  if (x  < 0) return false;
   let xCopy = x;
   let rev = 0;
   while (x > 0) {
